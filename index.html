@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sacred Timeline - TVA</title>
+    <!-- Cinematic serif for headers & retro mono for data -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The Void Base -->
+    <div class="void-background">
+        <!-- Cosmic dust/star field -->
+        <canvas id="starsCanvas"></canvas>
+    </div>
+    
+    <!-- Core Visualization for Sacred Timeline -->
+    <canvas id="timelineCanvas"></canvas>
+    
+    <!-- Cinematic Vignette -->
+    <div class="vignette"></div>
+
+    <!-- TVA Monitor Overlay -->
+    <header class="tva-header">
+        <div class="logo">TVA</div>
+        <div class="status">
+            <span>STATUS: SECURE</span>
+            <span>BRANCH RATIO: 0.00%</span>
+        </div>
+    </header>
+
+    <footer class="tva-footer">
+        <h1 class="main-title">SACRED TIMELINE</h1>
+        <p class="subtitle">For All Time. Always.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

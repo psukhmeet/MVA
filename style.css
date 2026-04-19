@@ -1,0 +1,129 @@
+:root {
+    --void-bg: #030508;
+    --tva-orange: rgba(209, 122, 34, 0.9);
+    --tva-offwhite: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--void-bg);
+    font-family: 'Roboto Mono', monospace;
+    color: var(--tva-offwhite);
+    /* Prevent text selection to feel more like an app */
+    user-select: none;
+}
+
+.void-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Horizontal gradient matching the new left-to-right flow */
+    background: radial-gradient(ellipse at 50% 50%, rgba(10, 20, 40, 0.6) 0%, rgba(5, 10, 20, 0.8) 40%, var(--void-bg) 80%);
+    z-index: 1;
+}
+
+#starsCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+#timelineCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+
+.vignette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Vignette effect */
+    background: radial-gradient(circle, rgba(0,0,0,0) 50%, rgba(0,0,0,0.85) 100%);
+    pointer-events: none;
+    z-index: 3;
+}
+
+/* TVA Overlay */
+.tva-header {
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    right: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--tva-orange);
+    letter-spacing: 6px;
+    text-shadow: 0 0 10px rgba(209, 122, 34, 0.4);
+}
+
+.status {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 0.95rem;
+    letter-spacing: 2.5px;
+    color: var(--tva-orange);
+    opacity: 0.85;
+}
+
+.status span {
+    margin-bottom: 6px;
+}
+
+.tva-footer {
+    position: absolute;
+    bottom: 50px;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.main-title {
+    font-family: 'Cinzel', serif;
+    font-size: 4.5rem;
+    font-weight: 400;
+    letter-spacing: 18px;
+    color: var(--tva-offwhite);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.25), 0 0 40px rgba(209, 122, 34, 0.2);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    /* Optical correction for the huge letter spacing */
+    margin-right: -18px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    color: var(--tva-orange);
+    font-style: italic;
+    opacity: 0.9;
+}
